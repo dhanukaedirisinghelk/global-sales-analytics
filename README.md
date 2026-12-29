@@ -237,9 +237,7 @@ No live deployment URL is claimed here.
 
 **Dhanuka Edirisinghe**  
 Data Science | Business Intelligence | Data Analytics | AI Engineering  
-MSc Technology Management | BSc Management Information Systems
-
-Part of the **100 Data Science & AI Projects Portfolio**.
+MSc in Technology Management | BSc in Management Information Systems
 
 ## © Copyright and intellectual property
 
