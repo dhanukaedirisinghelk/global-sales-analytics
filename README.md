@@ -239,7 +239,6 @@ No live deployment URL is claimed here.
 Data Science | Business Intelligence | Data Analytics | AI Engineering  
 MSc Technology Management | BSc Management Information Systems
 
-Part of the **100 Data Science & AI Projects Portfolio**.
 
 ## © Copyright and intellectual property
 
